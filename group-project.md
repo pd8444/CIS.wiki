@@ -3,7 +3,7 @@
 ### By Cody Hohenberger, Tyler Bayless, Pietro Augusto De Ouro Preto, and Petar Krivokuca
 
 ## windows
-![](http://logok.org/wp-content/uploads/2014/12/Windows-logo-2012.
+ ![](http://logok.org/wp-content/uploads/2014/12/Windows-logo-2012.png)
 
 ###  Windows is a multitasking operating system for computers and mobile devices, developed by Microsoft in 1985, one of the most used around the world. Since then, this operating system has evolved, in terms of functionality, design, and efficiency. So far, Microsoft already has dozens of updates, the most recent is the Windows 10.
 Several products are part of the Microsoft Windows "family," such as Windows Live, Windows Media Center, Windows Media Player, and other software that have been developed exclusively to enhance the performance of Microsoft-made operating systems.
