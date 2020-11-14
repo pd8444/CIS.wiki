@@ -1,6 +1,6 @@
 # Operating Systems
 
-### By Cody Hohenberger, Tyler Bayless, Pietro Augusto De Ouro Preto, and Petar Krivokuca
+## By Cody Hohenberger, Tyler Bayless, Pietro Augusto De Ouro Preto, and Petar Krivokuca
 
 ## windows
  ![](http://logok.org/wp-content/uploads/2014/12/Windows-logo-2012.png)
